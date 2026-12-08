@@ -79,7 +79,7 @@ Vejo o SigmaCamp como uma oportunidade de aprofundar meus conhecimentos, descobr
     {
         id: 14, name: 'Pedro Marques', bio: `Olá, meu nome é Pedro Marques, tenho 17 anos e, desde muito cedo, tenho interesse pelas ciências e pela matemática. Ao terminar o ensino fundamental, ingressei no Instituto Federal de Alagoas e, posteriormente, no NES, locais onde meu contato com as ciências exatas, principalmente a computação, aumentou. Com o NES, participei de olimpíadas de conhecimento e de outros projetos, como o desenvolvimento da plataforma do SigmaChallenge. Participei de edições do SigmaFestival e agora fui aprovado no ETAPA SigmaCamp! Vejo esse evento como uma oportunidade de aumentar meus conhecimentos e entrar em contato com professores das áreas em que desejo atuar.`},
     {
-        id: 15, name: 'José Cecílio de Souza Neto', location: 'Santana do Mundaú, AL', photo: 'jose_cecilio.jpeg', bio: `Meu nome é José Cecílio de Souza Neto e sou de Santana do Mundaú, uma pequena cidade do interior de Alagoas.
+        id: 15, name: 'José Cecílio de Souza Neto', location: 'Santana do Mundaú, AL', photo: 'jose_cecilio.jpeg', bio: `Meu nome é José Cecílio de Souza Neto, sou natural de Santana do Mundaú, uma pequena cidade do interior de Alagoas, e venho de uma família humilde, filho de dois servidores públicos municipais.
 
 Desde cedo, sempre tive curiosidade em aprender, ler e explorar conhecimentos que vão além dos limites da sala de aula. Ao longo da minha trajetória acadêmica, tive a oportunidade de participar de diversas olimpíadas científicas, experiências que contribuíram significativamente para minha formação. Entre minhas principais conquistas, estão as medalhas de ouro na OAM e na OBFEP, bronze na OBFEP e bronze na OBMEP.
 

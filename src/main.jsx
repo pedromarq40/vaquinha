@@ -263,13 +263,10 @@ function Meaning() {
   );
 }
 
-const initials = (name) =>
-  name
-    .split(" ")
-    .filter((w) => w.length > 2)
-    .slice(0, 2)
-    .map((w) => w[0])
-    .join("");
+const orderedStudents = [
+  ...students.filter((student) => student.photo),
+  ...students.filter((student) => !student.photo),
+];
 
 function Students() {
   return (
@@ -281,17 +278,16 @@ function Students() {
           <span className="soft-dark">Contada por quem viveu.</span>
         </h2>
         <ol className="people">
-          {students.map((s, i) => (
-            <li key={s.id} className={"person" + (i % 2 ? " person--flip" : "")}>
-              <div className="person__pic">
-                {s.photo ? (
+          {orderedStudents.map((s, i) => (
+            <li
+              key={s.id}
+              className={`person${s.photo ? (i % 2 ? " person--flip" : " person--with-photo") : ""}`}
+            >
+              {s.photo && (
+                <div className="person__pic">
                   <img loading="lazy" src={img(s.photo)} alt={`Foto de ${s.name}`} />
-                ) : (
-                  <div className={`person__mono tone-${i % 3}`} aria-hidden="true">
-                    {initials(s.name)}
-                  </div>
-                )}
-              </div>
+                </div>
+              )}
               <div className="person__text">
                 <p className="person__where">{s.location || "Estudante do NES"}</p>
                 <h3>{s.name}</h3>
@@ -302,9 +298,6 @@ function Students() {
             </li>
           ))}
         </ol>
-        <p className="people__more">
-          Mais {15 - students.length === 1 ? "um perfil chega" : "perfis chegam"} em breve.
-        </p>
       </div>
     </section>
   );

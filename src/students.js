@@ -1,10 +1,6 @@
 // Edite esta lista para adicionar estudantes. Fotos ficam em public/photos/.
 export const students = [
     {
-        id: 1, name: 'Vitória Cruz', location: 'Espírito Santo', photo: 'vitoria.jpg', bio: `Meu nome é Vitória Cruz, sou do Espírito Santo e, ao longo da minha trajetória, participei de diversas olimpíadas científicas, conquistando mais de 20 medalhas e premiações em competições como OBMEP, Canguru, OBA, OBT... Tenho especial interesse por Matemática, programação e tecnologia, e gosto de buscar oportunidades que me permitam aprofundar meus conhecimentos nessas áreas.
-
-Atualmente, estudo no IFES, onde faço o curso técnico em Informática para Internet, e participo do NES. Também tive a oportunidade de participar do PIC e da Behring Academy. Em 2026, participei do SigmaCamp Brasil e do SigmaNext, experiências que me permitiram conhecer pessoas de diferentes lugares, compartilhar conhecimentos e ampliar meus horizontes.`},
-    {
         id: 2, name: 'Eduardo Gabriel', location: 'Maceió, AL', photo: 'eduardo.jpeg', bio: `Sou Eduardo Gabriel, tenho 16 anos e moro no subúrbio de Maceió, Alagoas. Sou de família de baixa renda, sendo minha mãe beneficiária do Bolsa Família. Estudo no Colégio da Polícia Militar Tiradentes e também no Novo Ensino Suplementar (NES), na UFAL, além de ter conquistado, por meio de prova e concurso, um intercâmbio acadêmico gratuito em inglês na Inglaterra pelo programa Daqui para o Mundo.
 
 A matemática e a computação sempre guiaram meu caminho, começando pela OBMEP e pelo interesse em raciocínio lógico. Conquistei medalhas e menções em olimpíadas científicas como OBMEP, OBFEP, OAM, OAC e CONEMAT, concluí o PIC Jr., participei do workshop de soluções matemáticas do CEMEAI e atuei no desenvolvimento do projeto Karu.
@@ -15,14 +11,15 @@ Hoje, sigo me preparando para exames no Brasil e no exterior, mirando a graduaç
 
 Uma das experiências mais importantes foi o NES, que me permitiu aprofundar conhecimentos e ter contato com conteúdos de nível universitário. Atualmente, continuo buscando me desenvolver, principalmente nas áreas de matemática, computação e inteligência artificial. Vejo o SigmaCamp como uma oportunidade de conhecer novas áreas, pessoas com interesses semelhantes e enxergar novos horizontes para meu futuro. Considerando minha realidade financeira, receber esse apoio seria fundamental para que eu pudesse participar dessa experiência, que acredito que teria muito a acrescentar à minha trajetória.`},
     {
-        id: 4, name: 'Allan Tomás Mozelle', location: 'Espírito Santo', photo: 'alan_mozelle.jpg', bio: `Sou Allan Tomás Mozelle, nasci em Vitória (ES) e tenho 17 anos e fui aprovado para a etapa do SigmaCamp!
+        id: 4, name: 'Allan Tomás Mozelle', location: 'Espírito Santo', photo: 'alan_mozelle.jpg', bio: `Sou Allan Tomás Mozelle, nasci em Vitória (ES) e tenho 17 anos e fui aprovado para o SigmaCamp!
+
+Minha mãe é manicure e meu pai é entregador intermunicipal. Ambos são beneficiários de programas sociais do governo e não possuem condições financeiras de me ajudar com os estudos, apesar de desejarem muito.
 
 Estudei toda minha vida em colégios públicos, no nono ano entrei no IFES, e fui aprovado no IFF estudando com livros emprestados de amigos meus.
 No primeiro ano obtive menção honrosa na OBSAT, entrei no NES onde aprendi assuntos como Álgebra Linear, programação e Cálculo.
 
-Minha mãe é manicure e meu pai é entregador intermunicipal. Ambos são beneficiários de programas sociais do governo e não possuem condições financeiras de me ajudar com os estudos, apesar de desejarem muito.
 
-Esse auxílio me ajudaria a participar de um evento muito importante para minha formação e carreira acadêmica.`},
+Esse auxílio me ajudaria a participar de um evento muito importante para minha formação e carreira acadêmica. allan tomas mozelle`},
     {
         id: 6, name: 'Maria Karleandra', photo: 'karleandra.jpeg', bio: `Meu nome é Maria Karleandra, sou de Maceió (AL) e sempre fui movida pela curiosidade e pela vontade de aprender, explorar novas ideias e ir além do que é apresentado em sala de aula. Venho de uma família com condições financeiras limitadas, sou filha de um vigilante e de uma dona de casa, e, por meio do apoio do NES, tive a oportunidade de receber uma bolsa para estudar no Colégio Fantástico, oportunidade que tem sido fundamental para minha formação acadêmica e pessoal.
 
@@ -38,7 +35,11 @@ Desde então, passei a enxergar o estudo para além das notas e dos resultados a
 
 Embora ainda não possua medalhas ou grandes méritos acadêmicos, continuo buscando oportunidades para aprender, evoluir e superar meus próprios limites. Atualmente, dedico-me a fortalecer minha base e aprofundar constantemente meus conhecimentos em matemática e suas aplicações, sempre em busca de novos desafios e, futuramente, da oportunidade de ajudar outras pessoas que, assim como eu, precisaram descobrir que são capazes de aprender muito mais do que imaginavam.`},
     {
-        id: 8, name: 'Fernanda Eloá da Silva Sales', location: 'Timbiras, MA', bio: `Meu nome é Fernanda Eloá da Silva Sales, tenho 16 anos e sou natural de Timbiras, no interior do estado do Maranhão. Sou estudante do ensino médio e tenho grande interesse pela matemática e pelas ciências, especialmente pelas olimpíadas acadêmicas.
+        id: 1, name: 'Vitória Cruz', location: 'Espírito Santo', photo: 'vitoria.jpg', bio: `Meu nome é Vitória Cruz, sou do Espírito Santo e, ao longo da minha trajetória, participei de diversas olimpíadas científicas, conquistando mais de 20 medalhas e premiações em competições como OBMEP, Canguru, OBA, OBT... Tenho especial interesse por Matemática, programação e tecnologia, e gosto de buscar oportunidades que me permitam aprofundar meus conhecimentos nessas áreas.
+
+Atualmente, estudo no IFES, onde faço o curso técnico em Informática para Internet, e participo do NES. Também tive a oportunidade de participar do PIC e da Behring Academy. Em 2026, participei do SigmaCamp Brasil e do SigmaNext, experiências que me permitiram conhecer pessoas de diferentes lugares, compartilhar conhecimentos e ampliar meus horizontes.`},
+    {
+        id: 8, name: 'Fernanda Eloá da Silva Sales', location: 'Timbiras, MA', photo: 'fernanda.jpeg', bio: `Meu nome é Fernanda Eloá da Silva Sales, tenho 16 anos e sou natural de Timbiras, no interior do estado do Maranhão. Sou estudante do ensino médio e tenho grande interesse pela matemática e pelas ciências, especialmente pelas olimpíadas acadêmicas.
 
 Minha trajetória começou no Centro Timbirense de Matemática, que despertou minha paixão pela matemática e me incentivou a buscar novos desafios. Desde então, conquistei mais de 40 premiações e reconhecimentos em olimpíadas de matemática, astronomia, astronáutica, robótica e outras áreas. Entre eles, estão medalhas em competições como OBMEP, Canguru de Matemática, Mandacaru, OBA, Copa Nordestina e Torneio Meninas na Matemática. Também faço parte do PETI (Programa Especial de Treinamento Internacional) e do NES, onde continuo aprofundando meus conhecimentos.
 

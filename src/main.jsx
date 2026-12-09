@@ -55,7 +55,7 @@ function Hero() {
             <span className="dot" aria-hidden="true" /> Novo Ensino Suplementar · UFAL
           </p>
           <h1 id="hero-title">
-            15 estudantes do NES a caminho do ETAPA SigmaCamp 2027.
+            {students.length} estudantes do NES a caminho do ETAPA SigmaCamp 2027.
           </h1>
           <p className="lead">
             Fomos aprovados no SigmaChallenge. Agora falta pagar a viagem até
@@ -79,7 +79,7 @@ function Hero() {
       <dl className="wrap hero__facts">
         <div>
           <dt>Estudantes</dt>
-          <dd>15</dd>
+          <dd>{students.length}</dd>
         </div>
         <div>
           <dt>Meta</dt>
@@ -285,7 +285,12 @@ function Students() {
             >
               {s.photo && (
                 <div className="person__pic">
-                  <img loading="lazy" src={img(s.photo)} alt={`Foto de ${s.name}`} />
+                  <img
+                    loading="lazy"
+                    src={img(s.photo)}
+                    alt={`Foto de ${s.name}`}
+                    style={{ objectPosition: s.photoPosition }}
+                  />
                 </div>
               )}
               <div className="person__text">
@@ -324,7 +329,7 @@ function Support() {
         <div>
           <p className="kicker">Apoie</p>
           <h2 id="support-title">
-            Ajude 15 estudantes a chegar em Valinhos.
+            Ajude {students.length} estudantes a chegar em Valinhos.
           </h2>
           <p className="support__lead">
             A vaga no ETAPA SigmaCamp a gente já conquistou. O que pesa agora é
